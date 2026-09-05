@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>JavaScript Addition Function</title>
+    <script>
+        function addition(a, b){
+            return a + b;
+        }
+    </script>
+</head>
+<body>
+    <h3> Addition Program</h3>
+    <label for="a">First Number:</label>
+    <input type="number" id="a">
+    <br><br>
+    <label for="b">Second Number:</label>
+    <input type="number" id="b">
+    <br><br>
+    <button onclick="document.write('Result: ' + addition(parseInt(document.getElementById('a').value), parseInt(document.getElementById('b').value)))">Add</button>
+</body>
+</html>
